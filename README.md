@@ -51,3 +51,7 @@ JAR Maven ở `target/`. Không upload thư mục `target/` hoặc `build/` lên
 
 ## Lưu ý
 Đây là bản nâng cấp mã nguồn v2; cần build và thử trên máy chủ staging trước khi thay JAR đang chạy. EXPLOSION đang tạo nổ không phá block và không gây cháy. Skill `on_hit` chạy theo sự kiện đánh trúng.
+
+## Community & Support
+
+Need help, report a bug, or discuss this project? Join the [AnNgTv Community on Discord](https://discord.gg/5KvDH4UJcZ).
